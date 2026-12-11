@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f7f7f5"><meta name="description" content="MY DAILY 365 – Trợ lý quản lý công việc cá nhân.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="MY DAILY 365">
+<title>MY DAILY 365</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="./icons/logo.svg"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><link rel="stylesheet" href="./styles.css">
+<script defer src="./app.js"></script></head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar"><a class="brand" href="#today"><img src="./icons/logo.svg" alt="" width="42" height="42"><div><strong>MY DAILY 365</strong><small>Không gian cá nhân</small></div></a><button class="primary wide" data-action="new-task">＋ Công việc mới</button><nav id="side-nav" aria-label="Điều hướng chính"></nav><div class="side-bottom"><div class="local-status"><span class="status-dot"></span><span id="storage-label">Đang mở dữ liệu…</span></div><button class="nav-button" data-action="theme"><span>◐</span> Đổi giao diện</button><small>V1.0 · Riêng tư trên thiết bị</small></div></aside>
+<div class="workspace"><header class="topbar"><button class="icon-button mobile-menu" data-action="menu" aria-label="Mở menu">☰</button><div><div class="top-title" id="top-title">Hôm nay</div><small id="top-date"></small></div><div class="top-actions"><button class="icon-button" data-action="theme" aria-label="Đổi giao diện" title="Đổi giao diện">◐</button><button class="primary compact" data-action="new-task">＋ <span>Thêm việc</span></button></div></header><main id="main" tabindex="-1" aria-live="off"><p>Đang tải ứng dụng…</p></main><footer class="footer">MY DAILY 365 · Làm việc khoa học, sống chủ động.</footer></div>
+</div><div id="overlay" class="overlay" hidden></div><nav id="mobile-nav" class="mobile-nav" aria-label="Điều hướng nhanh"></nav>
+<dialog id="dialog"><form id="dialog-form"><header class="dialog-head"><h2 id="dialog-title"></h2><button type="button" class="icon-button" data-action="close-dialog" aria-label="Đóng">×</button></header><div id="dialog-body" class="dialog-body"></div><footer class="dialog-footer"><button type="button" class="secondary" data-action="close-dialog">Hủy</button><button type="submit" class="primary" id="dialog-submit">Lưu</button></footer></form></dialog>
+<div id="toast" class="toast" role="status" hidden></div><input type="file" id="import-file" accept="application/json,.json" hidden><noscript>Ứng dụng cần JavaScript để hoạt động.</noscript></body></html>
